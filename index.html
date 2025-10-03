@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>バイブコーディング入門</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+      background: linear-gradient(135deg, #7F00FF, #E100FF);
+      color: white;
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+
+    header {
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      animation: slideDown 1.5s ease;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px 0;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background: rgba(255,255,255,0.2);
+    }
+
+    footer {
+      padding: 30px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+
+    /* animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes slideDown {
+      from {transform: translateY(-50px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ようこそ！バイブコーディングへ</h1>
+    <p>プログラミング知識ゼロで、AIと一緒にサイトやツールを作れる時代へ</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>💡 アイデアを言うだけ</h2>
+      <p>「こんなアプリ欲しい」と伝えると、AIがコードを作ってくれます。</p>
+    </div>
+
+    <div class="card">
+      <h2>🌍 世界に公開できる</h2>
+      <p>GitHubを使えば、作ったものをURLで公開できます。</p>
+    </div>
+
+    <div class="card">
+      <h2>🚀 初心者でも大丈夫</h2>
+      <p>専門知識なしでOK。AIがあなたの相棒になります。</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Vibe Coding Demo</p>
+  </footer>
+</body>
+</html>
